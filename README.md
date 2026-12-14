@@ -16,5 +16,7 @@ Les points forts du projet :
 * 🦅 Plus rapide
 * 💻 Codé en JavaScript avec Electron
 
+**➕ Rien n'est fait par IA !**
+
 > [!WARNING]
 > ❌ Le projet marche uniquement en **France** !
