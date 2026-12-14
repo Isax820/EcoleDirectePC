@@ -1,0 +1,39 @@
+{
+  "name": "ecoledirecte",
+  "version": "1.0.0",
+  "description": "Unofficial EcoleDirecte PC Version",
+  "license": "MIT",
+  "type": "commonjs",
+  "main": "main.js",
+  "repository": {
+		"type": "git",
+		"url": "https://github.com/Isax820/EcoleDirectePC"
+	},
+  "author": {
+		"name": "Isax82",
+		"email": "isax5960@gmail.com",
+    "url": "https://github.com/Isax820"
+	},
+  "scripts": {
+    "start": "electron .",
+    "build": "electron-builder"
+  },
+  "devDependencies": {
+    "electron": "^45.7.0",
+    "electron-builder": "^26.18.0"
+  },
+  "build": {
+    "appId": "com.isax.ecoledirecte",
+    "productName": "EcoleDirecte",
+    "directories": {
+      "output": "dist"
+    },
+    "win": {
+      "icon": ".github/icon.ico",
+      "target": "nsis"
+    }
+  },
+  "allowScripts": {
+    "electron@45.7.0": true
+  }
+}
