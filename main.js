@@ -5,7 +5,7 @@ function createWindow() {
         width: 1200,
         height: 800,
         title: "EcoleDirecte",
-        icon: __dirname + '/.github/icon.ico'
+        icon: __dirname + '/.github/static/icon.ico'
     });
 
     win.removeMenu();
